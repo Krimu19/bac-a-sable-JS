@@ -1,0 +1,38 @@
+.align-item{
+    align-items: center;
+}
+.red{
+    color: red;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+.space-between{
+    justify-content: space-between;
+}
+.global {
+  margin-left: auto;
+  margin-right: auto;
+  width:30%; /* largeur obligatoire pour être centré */
+}
+.mt-200{
+    margin-top: 200px;
+}
+.ml-10{
+    margin-right: 10px;
+}
+h1{
+ color: red;
+}
+.gold{
+    color: goldenrod;
+}
+.border{
+    border: 5px solid black;
+    height: 50px;
+    width: 50px;
+}
+.mtop-10{
+    margin-top: 128px;
+}

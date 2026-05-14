@@ -1,0 +1,28 @@
+.deeppink{
+    background-color: deeppink;
+}
+.txt-white{
+    color: white;
+}
+.mb-50{
+    margin-bottom: 50px;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+.space-between{
+    justify-content: space-between;
+}
+.w30{
+    width:30%
+}
+.txt-center{
+    align-items: center;
+}
+.or{
+    background-color: goldenrod;
+}
+.radius{
+    border-radius: 20px;
+}

@@ -43,17 +43,18 @@ nouvelleOffre("matcha", "café, bubble tea, tisane")
 // role : afficher des balises a ma page html    
 // parametre : la balise a ajouter
 // return : rien 
+/**
 function ajouterBalise(balise){
     document.querySelector("body").innerHTML+=balise   // ajouter des balise directement en html
 }
 ajouterBalise("<h1>coucou</h1>")
 ajouterBalise("<p> trop fort en js</p>")
-
+*/
 // role : ajouter l'addition de deux chiffres   
 // parametre : les chiffres a addition
 // return : rien
 function  afficherAddition(a, b){
-    ajouterBalise(`<p> ${a+b}`)
+   // ajouterBalise(`<p> ${a+b}`)
 }
 afficherAddition(25, 14)
 
@@ -71,10 +72,59 @@ verifiMail("contact@gmail.com")
 // return : rien
 function poserQuestion(question) {
   let reponse = prompt(question);
-  return (reponse);
+  return reponse;
 }
 
 // Utilisation
 let resultat = poserQuestion("Quel est ton nom ?");
 console.log(resultat);
 
+// role : convertir un prix en dollar    
+// parametre : le prix en dollar a convertir et taux de change 
+// return : le prix  convertit
+
+function convertion(prix, taux){
+    return prix * taux 
+}
+let resulatC = convertion(3, 1.17)
+console.log(`le resulat ${resulatC} dollars`)
+
+
+
+function convertiseur(){
+    
+    // prix a convertir
+    let prix = parseFloat(prompt ("qu'elle prix tu veux convertir"))
+    // demande le taux 
+    let taux = parseFloat(prompt("a quel taux ?"))
+    // convertie
+    
+    // retour resulat
+    return prix * taux
+}
+let prixConvertit= convertiseur()
+alert(`le prix convertie est de ${prixConvertit} en dollars`)
+
+// role : calculer la moyenn des matier de l'eleve 
+// parametre : rien 
+// return : la moyenne  
+
+function matierC (){
+
+    //note matier math
+    let math = parseFloat(prompt ("que'elle etait votre note en math ?"))
+    //note matier geographie
+    let geographie = parseFloat(prompt ("que'elle etait votre note en geographie ?"))
+    //note matier musique
+    let musique = parseFloat(prompt ("que'elle etait votre note en musique ?"))
+    //note matier anglais
+    let anglais = parseFloat(prompt ("que'elle etait votre note en anglais ?"))
+    //note matier francais
+    let francais = parseFloat(prompt ("que'elle etait votre note en francais ?"))
+
+    //retour moyen 
+    return (math + geographie + musique + anglais + francais) /5
+}
+
+let moyenneMatier = matierC()
+alert(`la moyenne de tous les matier sont ${moyenneMatier} sur 20 !`)
