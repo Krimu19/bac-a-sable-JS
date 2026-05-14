@@ -253,7 +253,7 @@ function scenario(motAencoder){
 
 
 
-// EXERCICES JACKPOT
+// EXERCICES JACKPOT de moi 
 
 //role : afficher des emoji si son identique 
 // parametre : les emoji 
